@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Tiger",
+    "emoji": "🐯",
+    "features": [
+      "tiger","orange fur","black stripes","large","carnivore","forest",
+      "jungle","predator","hunts","stealth","strong","muscular","solitary",
+      "territorial","sharp teeth","night hunter"
+    ]
+  },
+  {
+    "name": "Lion",
+    "emoji": "🦁",
+    "features": [
+      "lion","yellow fur","mane","king","king of jungle","leader","dominant",
+      "carnivore","savanna","grassland","roars","pride","group animal",
+      "predator","hunter","strong"
+    ]
+  },
+  {
+    "name": "Elephant",
+    "emoji": "🐘",
+    "features": [
+      "elephant","gray skin","huge","large","trunk","tusks","big ears",
+      "herbivore","heavy","intelligent","memory","herd","gentle","water lover"
+    ]
+  },
+  {
+    "name": "Giraffe",
+    "emoji": "🦒",
+    "features": [
+      "giraffe","tall","long neck","long legs","spotted","yellow","herbivore",
+      "savanna","eats leaves","gentle","tree eater"
+    ]
+  },
+  {
+    "name": "Zebra",
+    "emoji": "🦓",
+    "features": [
+      "zebra","black and white stripes","horse like","herbivore","savanna",
+      "fast runner","group animal"
+    ]
+  },
+  {
+    "name": "Cheetah",
+    "emoji": "🐆",
+    "features": [
+      "cheetah","fastest animal","very fast","runs fast","spotted","slim",
+      "carnivore","savanna","predator","speed","hunts"
+    ]
+  },
+  {
+    "name": "Leopard",
+    "emoji": "🐆",
+    "features": [
+      "leopard","spotted","carnivore","forest","stealth","climbs trees",
+      "predator","night hunter","camouflage"
+    ]
+  },
+  {
+    "name": "Bear",
+    "emoji": "🐻",
+    "features": [
+      "bear","brown","large","forest","omnivore","thick fur","hibernates",
+      "strong","heavy"
+    ]
+  },
+  {
+    "name": "Wolf",
+    "emoji": "🐺",
+    "features": [
+      "wolf","gray fur","pack","carnivore","forest","howling","team hunter",
+      "sharp teeth"
+    ]
+  },
+  {
+    "name": "Fox",
+    "emoji": "🦊",
+    "features": [
+      "fox","small","orange fur","bushy tail","clever","forest","fast",
+      "carnivore","smart"
+    ]
+  },
+  {
+    "name": "Rabbit",
+    "emoji": "🐰",
+    "features": [
+      "rabbit","small","long ears","herbivore","fast","jumps","burrow",
+      "cute","timid"
+    ]
+  },
+  {
+    "name": "Deer",
+    "emoji": "🦌",
+    "features": [
+      "deer","antlers","herbivore","forest","fast","graceful","gentle"
+    ]
+  },
+  {
+    "name": "Kangaroo",
+    "emoji": "🦘",
+    "features": [
+      "kangaroo","jumps","hops","pouch","strong legs","australia","herbivore"
+    ]
+  },
+  {
+    "name": "Panda",
+    "emoji": "🐼",
+    "features": [
+      "panda","black and white","bamboo","lazy","herbivore","cute","slow"
+    ]
+  },
+  {
+    "name": "Owl",
+    "emoji": "🦉",
+    "features": [
+      "owl","nocturnal","night","big eyes","bird","flies","silent","hunter"
+    ]
+  },
+  {
+    "name": "Eagle",
+    "emoji": "🦅",
+    "features": [
+      "eagle","sharp vision","bird","flies","predator","strong wings","hunter"
+    ]
+  },
+  {
+    "name": "Penguin",
+    "emoji": "🐧",
+    "features": [
+      "penguin","black and white","bird","cannot fly","swims","cold","ice"
+    ]
+  },
+  {
+    "name": "Snake",
+    "emoji": "🐍",
+    "features": [
+      "snake","long body","no legs","reptile","slithers","venom","poison"
+    ]
+  },
+  {
+    "name": "Crocodile",
+    "emoji": "🐊",
+    "features": [
+      "crocodile","reptile","water","sharp teeth","river","dangerous","swims"
+    ]
+  },
+  {
+    "name": "Dog",
+    "emoji": "🐶",
+    "features": [
+      "dog","domestic","pet","loyal","barks","friendly","human companion"
+    ]
+  },
+  {
+    "name": "Cat",
+    "emoji": "🐱",
+    "features": [
+      "cat","domestic","pet","meows","cute","fur","lazy","hunts mice"
+    ]
+  },
+  {
+    "name": "Cow",
+    "emoji": "🐮",
+    "features": [
+      "cow","domestic","farm animal","herbivore","milk","slow","gentle"
+    ]
+  },
+  {
+    "name": "Horse",
+    "emoji": "🐴",
+    "features": [
+      "horse","domestic","farm animal","fast","herbivore","transport","riding"
+    ]
+  },
+  {
+    "name": "Goat",
+    "emoji": "🐐",
+    "features": [
+      "goat","domestic","farm animal","horns","herbivore","milk","small"
+    ]
+  },
+  {
+    "name": "Chicken",
+    "emoji": "🐔",
+    "features": [
+      "chicken","domestic","farm animal","bird","lays eggs","feathers"
+    ]
+  }
+]
